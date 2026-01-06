@@ -1,0 +1,105 @@
+:root {
+    --heading: rgb(109, 49, 0);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e9e9e9;
+    scroll-behavior: smooth;
+}
+
+.product-gen-main-sec h1 {
+    color: var(--heading);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.1;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+.product-gen-main-sec h2 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.1;
+    text-transform: capitalize;
+    margin-bottom: 12px;
+}
+
+.product-gen-main-sec {
+    width: 450px;
+    margin: 40px auto;
+    padding: 20px 15px 22px;
+    background: rgb(255, 255, 255);
+    border-radius: 8px;
+    box-shadow: 0 0 20px #6565ff;
+}
+
+.product-gen-main-sec input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 8px;
+    transition: 0.4s ease-in-out;
+    font-size: 16px;
+    color: #6d2800;
+    font-weight: normal;
+    line-height: 1.1;
+    border: 1px solid #798dff;
+    outline: none;
+}
+
+.product-gen-main-sec input:focus {
+    border: 1px solid #6d2800;
+}
+
+.product-btn-div {
+    text-align: center;
+}
+
+.product-gen-main-sec button {
+    width: 100%;
+    padding: 10px;
+    background: #6d2800;
+    color: #fff;
+    border: 1px solid #6d2800;
+    cursor: pointer;
+    outline: none;
+    transition: 0.4s ease-in-out;
+}
+
+.product-gen-main-sec button:hover {
+    box-shadow: inset 0 90px #ffe240;
+    color: #000;
+    border: 1px solid #000;
+}
+
+.product-card-main {
+    margin-top: 20px;
+    padding: 20px 16px 8px 16px;
+    border: 1px solid #463b00;
+    border-radius: 6px;
+    background: #463b00;
+}
+
+.tags-cls-inner {
+    padding-top: 18px;
+}
+
+.product-card-main .tags-cls-inner [class*="col-"] {
+    margin-bottom: 18px !important;
+}
+
+.product-card-main .tags-cls-inner p {
+    background: #ccddff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #000;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+
+.product-card-main p {
+    color: #fff;
+    font-size: 15px;
+}
